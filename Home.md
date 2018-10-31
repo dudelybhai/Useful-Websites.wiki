@@ -1,5 +1,5 @@
 Welcome to the Useful-Websites/Key Shortcuts wiki!
-
+I Hope these websites reduces our work and will shorter our time 
     apify.com — the perfect web scraping tool that lets you extract data from nearly any website.
     noisli.com — ambient noises to help you improve focus and boost productivity.
     iconfinder.com – millions of icons for all kinds of projects. Also try icons8.com and flaticon.com.
@@ -22,41 +22,7 @@ Welcome to the Useful-Websites/Key Shortcuts wiki!
     thunkable.com — build your own apps for Android and iOS by dragging blocks instead of writing code. Also see: glitch.com.
     duckduckgo.com – a clean alternative to google search that doesn’t track you on the Internet.
 
-keyboard Shortcuts
-?Useful Info?: HOW TO MAKE SYMBOLS WITH KEYBOARD.
-????????????
-Alt + 0153..... ™... trademark symbol
-Alt + 0169.... ©.... copyright symbol
-Alt + 0174..... ®....registeredtrademark symbol
-Alt + 0176 ...°......degree symbol
-Alt + 0177 ...±....plus-or-minus sign
-Alt + 0182 ...¶.....paragraph mark
-Alt + 0190 ...¾....fraction, three-fourths
-Alt + 0215 ....×.....multiplication sign
-Alt + 0162...¢....thecent sign
-Alt + 0161.....¡......upside down exclamation point
-Alt + 0191.....¿.....upside down question mark
-Alt + 1...........smiley face
-Alt + 2 ......?.....black smiley face
-Alt + 15.....¤.....sun
-Alt + 12......?.....female sign
-Alt + 11.....?......male sign
-Alt + 6.......??.....spade
-Alt + 5.......??......Club
-Alt + 3............. Heart
-Alt + 4.......??......Diamond
-Alt + 13......?.....eighth note
-Alt + 14......?......beamed eighth note
-Alt + 8721.... ?.... N-ary summation (auto sum)
-Alt + 251.....v.....square root check mark
-Alt + 8236.....8.....infinity
-Alt + 24.......?.....up arrow
-Alt + 25......?......down arrow
-Alt + 26.....?.....right arrow
-Alt + 27......?.....left arrow
-Alt + 18.....??......up/down arrow
-Alt + 29......??... left right arrow..
-
+Everyone Knows Keyboard Shortcuts but he have to use all the shortcuts
 =================
 1. CTRL+C (Copy)
 2. CTRL+X (Cut)
@@ -106,3 +72,4 @@ Dialog Box - Keyboard Shortcuts
 5. ALT+Underlined letter (Perform the corresponding command or select the corresponding option)
 6. ENTER (Perform the command for the active option or button)
 
+             
